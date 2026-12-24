@@ -1,0 +1,20 @@
+name: Almanac doctor
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# Read-only. Results stay in the job log and nothing is posted to the pull request.
+permissions:
+  contents: read
+
+jobs:
+  doctor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: python3 scripts/almanac_doctor.py

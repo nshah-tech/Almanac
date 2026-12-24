@@ -1,0 +1,13 @@
+{
+  "config": {
+    "default": true,
+    // Long lines are fine in prose and tables.
+    "MD013": false,
+    // Templates repeat headings such as "Steps" under different parents.
+    "MD024": { "siblings_only": true },
+    // The example hides its answers in a details element.
+    "MD033": { "allowed_elements": ["details", "summary"] }
+  },
+  "globs": ["**/*.md"],
+  "ignores": ["scratch/**"]
+}

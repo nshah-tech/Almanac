@@ -1,0 +1,34 @@
+{
+  "project": {
+    "name": "Acme Billing",
+    "description": "Invoicing for small accounting teams"
+  },
+  "workItemPrefix": "ACME",
+  "tracker": {
+    "enabled": false
+  },
+  "repos": [
+    {
+      "name": "api",
+      "purpose": "Invoices, customers and imports"
+    },
+    {
+      "name": "ui",
+      "purpose": "The web app"
+    }
+  ],
+  "release": {
+    "productionBranch": "production"
+  },
+  "permissions": {
+    "editFiles": "allowed",
+    "createBranch": "ask",
+    "commit": "ask",
+    "push": "ask",
+    "openPullRequest": "ask",
+    "trackerWrite": "ask",
+    "merge": "ask",
+    "deploy": "ask",
+    "deleteOrCleanUp": "ask"
+  }
+}
